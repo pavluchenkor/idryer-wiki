@@ -4,4 +4,4 @@ site/
 commit-message-map.json
 commit-message-raw-response.json
 prepare-commit-messages.mjs
-apply-commit-messages.mjs
+apply-commit-messages.mjs.translation-state.json
